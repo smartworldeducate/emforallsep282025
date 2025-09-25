@@ -1,4 +1,4 @@
-package com.ccsmatches.newarchitecture;
+package com.ccsmatch.newarchitecture;
 
 import android.app.Application;
 import androidx.annotation.NonNull;
@@ -19,9 +19,9 @@ import com.facebook.react.fabric.CoreComponentsRegistry;
 import com.facebook.react.fabric.FabricJSIModuleProvider;
 import com.facebook.react.fabric.ReactNativeConfig;
 import com.facebook.react.uimanager.ViewManagerRegistry;
-import com.ccsmatches.BuildConfig;
-import com.ccsmatches.newarchitecture.components.MainComponentsRegistry;
-import com.ccsmatches.newarchitecture.modules.MainApplicationTurboModuleManagerDelegate;
+import com.ccsmatch.BuildConfig;
+import com.ccsmatch.newarchitecture.components.MainComponentsRegistry;
+import com.ccsmatch.newarchitecture.modules.MainApplicationTurboModuleManagerDelegate;
 import java.util.ArrayList;
 import java.util.List;
 

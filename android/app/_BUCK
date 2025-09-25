@@ -35,12 +35,12 @@ android_library(
 
 android_build_config(
     name = "build_config",
-    package = "com.ccsmatches",
+    package = "com.ccsmatch",
 )
 
 android_resource(
     name = "res",
-    package = "com.ccsmatches",
+    package = "com.ccsmatch",
     res = "src/main/res",
 )
 

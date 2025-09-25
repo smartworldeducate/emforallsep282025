@@ -75,7 +75,7 @@ const SigninScreen = props => {
             {
               text: 'Update Now',
               onPress: () => {
-                VersionCheck.getStoreUrl({ appID: 'com.ccsmatches' }).then(url => {
+                VersionCheck.getStoreUrl({ appID: 'com.ccsmatch' }).then(url => {
                   Linking.openURL(url);
                 });
               },
